@@ -145,4 +145,4 @@ before the first file write (how much orientation the repo demanded), and
 grading adherence to the repo's own rules. `downstream_repeats` at the
 top level sets the runs per task (they are noisy; use 2–3 for a decision).
 `task eval:downstream NAME=x ITERATION=<stamp>` re-runs only that stage
-against an existing iteration. `repo-optimization` is the worked example.
+against an existing iteration. `repo-optimization`, now in hungovercoders/agent-standards, is the worked example.
