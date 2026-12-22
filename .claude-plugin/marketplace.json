@@ -1,7 +1,7 @@
 {
   "name": "datagriff",
   "metadata": {
-    "description": "dataGriff's agent skills in five families: API design and testing, data contracts, requirements and BDD, repo health, planning and writing"
+    "description": "dataGriff's agent skills: Microcks mocking and contract testing, datacontract-cli, Gherkin and Cucumber.js, and planning and writing. Repo health, OpenAPI, AsyncAPI, API security, ODCS and requirements skills moved to the hungovercoders marketplace"
   },
   "owner": {
     "name": "dataGriff",
@@ -12,25 +12,17 @@
       "name": "datagriff-skills",
       "source": "./",
       "strict": false,
-      "description": "All dataGriff skills as one bundle: OpenAPI and AsyncAPI authoring, API security, Microcks mocking and contract testing, ODCS data contracts and datacontract-cli, requirements to Gherkin and Cucumber.js, repo health (bus factor, consistency, declutter, agent optimisation), and planning and writing. The plugin root is the repo itself, so its skills/ directory is the plugin's skills - no duplication, and new skills ship automatically. To install one family instead, clone and run task install:skills GROUP=<family> (see docs/catalog.md).",
+      "description": "dataGriff's skills as one bundle: Microcks mocking and contract testing, datacontract-cli, Gherkin feature authoring and Cucumber.js automation, Goldratt's four questions, work breakdown and Orwell's prose rules. The repo-health, OpenAPI, AsyncAPI, API security, ODCS and requirements-to-gherkin skills now live in hungovercoders/agent-standards. The plugin root is the repo itself, so its skills/ directory is the plugin's skills. To install one family instead, clone and run task install:skills GROUP=<family> (see docs/catalog.md).",
       "author": {
         "name": "dataGriff",
         "url": "https://github.com/dataGriff"
       },
       "homepage": "https://github.com/dataGriff/skills",
       "keywords": [
-        "openapi",
-        "asyncapi",
-        "api-security",
-        "data-contracts",
-        "odcs",
         "gherkin",
         "bdd",
         "microcks",
-        "agent-skills",
-        "bus-factor",
-        "consistency",
-        "agents-md"
+        "agent-skills"
       ]
     }
   ]
